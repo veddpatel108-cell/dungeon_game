@@ -1,2 +1,2 @@
-# dungeon_game
-a text based dungeon game
+# game
+a text based game
